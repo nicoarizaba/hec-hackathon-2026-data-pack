@@ -30,7 +30,7 @@ This is a starting point. HappyRobot's Program Guide sets how the hackathon runs
 | `PRACTICE-SCENARIOS.md` | Scenarios to rehearse on, one or two per case |
 | `tools/verify_pack.py` | A checker that confirms the data still obeys its own rules after you extend it |
 | `tools/to_postgres.py` | Turns `data/` into `db/load.sql`, which loads the pack into a PostgreSQL database |
-| `db/load.sql` | The pack as SQL: every table dropped, recreated and filled, plus `pack_documents` holding the policies and failure switches as JSONB |
+| `db/load.sql` | The pack as SQL, in one transaction: every pack table created if missing, emptied and filled, plus `pack_documents` holding the policies and failure switches as JSONB |
 
 ## Load it into your organization's PostgreSQL
 
@@ -40,7 +40,7 @@ Each group's HappyRobot organization comes with its own PostgreSQL database. Loa
 psql "$DATABASE_URL" -f db/load.sql
 ```
 
-Running the same command again is the reset: every pack table goes back to the state of the CSVs. Tables you create yourself are left alone. If you extend the CSVs, run the checker first, then `python tools/to_postgres.py` to rebuild `db/load.sql`. How to reach your organization's database is in HappyRobot's platform guide.
+Running the same command again is the reset: every pack table goes back to the rows in the CSVs. Your own tables, views and extra columns are left alone. A foreign key from one of your tables to a pack table stops the reset and nothing changes, so keep pack ids in your tables as plain columns. If you extend the CSVs, run the checker first, then `python tools/to_postgres.py` to rebuild `db/load.sql`. How to reach your organization's database is in HappyRobot's platform guide.
 
 ## How to use it
 
