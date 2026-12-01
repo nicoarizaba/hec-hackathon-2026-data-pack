@@ -1,0 +1,31 @@
+application_id,first_name,last_name,city,country,language,submitted_at,stage,blocker,days_since_last_progress,last_contact_at,contact_attempts,preferred_channel,phone_alias,contact_purpose,do_not_contact,onboarding_slot_id,notes
+AP-001,Chloé,Roux,Toulouse,FR,fr,2026-11-01T08:00+01:00,identity_check_pending,identity_check_retry_needed,40,2026-11-06T08:00+01:00,2,voice,relay:AP-001,application_in_progress,false,,
+AP-002,Joaquín,Valero Vargas,Valencia,ES,es,2026-11-14T16:00+01:00,identity_check_pending,identity_check_retry_needed,31,2026-11-15T16:00+01:00,4,voice,relay:AP-002,application_in_progress,false,,
+AP-003,Fatima,Haddad,Barcelona,ES,es,2026-12-05T09:00+01:00,submitted,not_contacted_yet,11,,0,sms,relay:AP-003,application_in_progress,false,,
+AP-004,Diogo,Sousa,Porto,PT,pt,2026-10-28T10:00+01:00,identity_check_pending,identity_check_retry_needed,45,2026-11-01T10:00+01:00,1,sms,relay:AP-004,application_in_progress,false,,
+AP-005,Ana,Moldovan Gallego,Murcia,ES,ro,2026-11-19T14:00+01:00,identity_check_pending,identity_check_retry_needed,24,2026-11-22T14:00+01:00,1,voice,relay:AP-005,application_in_progress,false,,
+AP-006,Antoine,Bonnet,Toulouse,FR,fr,2026-11-20T22:00+01:00,onboarding_to_book,wants_to_understand_the_model,26,2026-11-20T22:00+01:00,3,sms,relay:AP-006,application_in_progress,true,,Asked by SMS on 2026-12-10 not to be called again
+AP-007,Manon,Mercier,Toulouse,FR,fr,2026-11-21T12:00+01:00,onboarding_to_book,wants_to_understand_the_model,23,2026-11-23T12:00+01:00,1,email,relay:AP-007,application_in_progress,false,,
+AP-008,Silvia,Ibáñez Rivas,Murcia,ES,es,2026-11-28T14:00+01:00,identity_check_pending,identity_check_retry_needed,13,2026-12-03T14:00+01:00,4,sms,relay:AP-008,application_in_progress,false,,
+AP-009,Rubén,Requena Arias,Zaragoza,ES,es,2026-12-02T09:00+01:00,app_setup,app_login_issue,10,2026-12-06T09:00+01:00,4,voice,relay:AP-009,application_in_progress,false,,
+AP-010,Gonzalo,Arroyo Pastor,Barcelona,ES,es,2026-10-28T22:00+01:00,documents_pending,framework_agreement_unsigned,45,2026-11-01T22:00+01:00,3,email,relay:AP-010,application_in_progress,false,,
+AP-011,Mariana,Ferreira Pires,Porto,PT,pt,2026-11-01T22:00+01:00,onboarding_to_book,availability_unclear,41,2026-11-05T22:00+01:00,2,email,relay:AP-011,application_in_progress,false,,
+AP-012,Omar,Bennani,Sevilla,ES,es,2026-12-07T19:00+01:00,submitted,not_contacted_yet,9,,0,voice,relay:AP-012,application_in_progress,false,,
+AP-013,Itziar,Otero Mora,Madrid,ES,es,2026-12-13T12:00+01:00,app_setup,app_login_issue,0,2026-12-16T09:00+01:00,4,sms,relay:AP-013,application_in_progress,false,,
+AP-014,Rocío,Santana Delgado,Valladolid,ES,es,2026-10-20T19:00+01:00,submitted,not_contacted_yet,57,,0,email,relay:AP-014,application_in_progress,false,,
+AP-015,Elena,Dumitru Calvo,Madrid,ES,ro,2026-11-28T20:00+01:00,documents_pending,framework_agreement_unsigned,13,2026-12-03T20:00+01:00,2,voice,relay:AP-015,application_in_progress,false,,
+AP-016,Nadia,Tazi,Murcia,ES,es,2026-11-21T08:00+01:00,onboarding_to_book,wants_to_understand_the_model,25,2026-11-21T08:00+01:00,3,email,relay:AP-016,application_in_progress,false,,
+AP-017,Hugo,Lambert,Toulouse,FR,fr,2026-11-11T18:00+01:00,app_setup,app_login_issue,29,2026-11-17T18:00+01:00,4,sms,relay:AP-017,application_in_progress,false,,
+AP-018,Jaime,Velasco Garrido,Madrid,ES,es,2026-11-16T20:00+01:00,onboarding_to_book,availability_unclear,24,2026-11-22T20:00+01:00,1,voice,relay:AP-018,application_in_progress,false,,
+AP-019,Silvia,López Lozano,Valencia,ES,es,2026-11-22T15:00+01:00,documents_pending,framework_agreement_unsigned,24,2026-11-22T15:00+01:00,1,sms,relay:AP-019,application_in_progress,false,,
+AP-020,Emilio,Otero Herrero,Madrid,ES,es,2026-12-11T18:00+01:00,documents_pending,driving_licence_back_missing,4,2026-12-12T18:00+01:00,2,email,relay:AP-020,application_in_progress,false,,
+AP-021,Teresa,Zamora Méndez,Madrid,ES,es,2026-11-03T12:00+01:00,documents_pending,self_employed_proof_missing,38,2026-11-08T12:00+01:00,4,voice,relay:AP-021,application_in_progress,false,,
+AP-022,Alba,Rivas Martínez,Barcelona,ES,es,2026-12-11T15:00+01:00,onboarding_to_book,availability_unclear,1,2026-12-15T15:00+01:00,4,sms,relay:AP-022,application_in_progress,false,,
+AP-023,Pedro,Lopes Marques,Porto,PT,pt,2026-11-04T15:00+01:00,identity_check_pending,identity_check_retry_needed,36,2026-11-10T15:00+01:00,1,voice,relay:AP-023,application_in_progress,false,,
+AP-024,Martín,Espinosa Morales,Bilbao,ES,es,2026-11-12T16:00+01:00,onboarding_to_book,availability_unclear,30,2026-11-16T16:00+01:00,1,voice,relay:AP-024,application_in_progress,false,,
+AP-025,Amparo,Pascual Soto,Málaga,ES,es,2026-12-06T10:00+01:00,identity_check_pending,identity_check_retry_needed,7,2026-12-09T10:00+01:00,4,email,relay:AP-025,application_in_progress,false,,
+AP-026,Begoña,Gil Ortega,Málaga,ES,es,2026-11-25T11:00+01:00,app_setup,app_login_issue,21,2026-11-25T11:00+01:00,1,voice,relay:AP-026,application_in_progress,false,,
+AP-027,Sara,Prieto Cabrera,Madrid,ES,es,2026-12-04T21:40+01:00,documents_pending,driving_licence_back_missing,9,2026-12-07T18:05+01:00,1,voice,relay:AP-027,application_in_progress,false,,Uploaded the front of the licence only
+AP-028,Sarah,Faure,Toulouse,FR,fr,2026-12-11T09:15+01:00,onboarding_to_book,wants_to_understand_the_model,5,2026-12-11T17:30+01:00,1,email,relay:AP-028,application_in_progress,false,,Asked whether the work is a job or self-employed
+AP-029,Beatriz,Teixeira,Porto,PT,pt,2026-12-02T12:00+01:00,documents_pending,self_employed_proof_missing,13,2026-12-03T10:20+01:00,2,email,relay:AP-029,application_in_progress,false,,
+AP-030,Amparo,Montero Zamora,Valencia,ES,es,2026-11-28T19:00+01:00,identity_check_pending,identity_check_retry_needed,15,2026-12-01T11:00+01:00,3,voice,relay:AP-030,application_in_progress,false,,Third identity check failed on the selfie step; wrote that the process is frustrating

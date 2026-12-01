@@ -1,0 +1,6 @@
+handoff_id,created_at,queue_id,subject_type,subject_id,reason,summary,status,acknowledged_by,acknowledged_at
+HO-001,2026-12-15T11:28+01:00,QU-OPS,move,MV-0094,no_more_eligible_drivers,"2 drivers offered in 1 round, none accepted; pickup 2026-12-18T11:00+01:00",acknowledged,OPS-ALIAS-02,2026-12-15T11:30+01:00
+HO-002,2026-12-11T22:15+01:00,QU-NIGHT,incident,IN-003,warning_light,Engine warning light came on; driver pulled over at a service area,acknowledged,OPS-ALIAS-07,2026-12-11T22:18+01:00
+HO-003,2026-12-14T19:27+01:00,QU-OPS,incident,IN-004,flat_tyre,Rear tyre puncture; car stopped on the hard shoulder,acknowledged,OPS-ALIAS-02,2026-12-14T19:29+01:00
+HO-004,2026-12-14T23:32+01:00,QU-CLAIMS,incident,IN-006,minor_collision,Low-speed contact in a car park; no one hurt,acknowledged,CLM-ALIAS-01,2026-12-15T09:16+01:00
+HO-005,2026-12-11T10:29+01:00,QU-OPS,incident,IN-008,wrong_vehicle_at_pickup,The plate at the site does not match the move,acknowledged,OPS-ALIAS-02,2026-12-11T10:31+01:00

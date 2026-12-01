@@ -1,0 +1,162 @@
+offer_id,move_id,driver_id,round,sent_at,channel,eligibility_reason,base_pay_eur,premiums,offered_total_eur,raised_to_eur,status,closed_at,reason
+OF-0001,MV-0132,DR-009,1,2026-12-10T13:03+01:00,voice,"0.3 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-10T13:27+01:00,no answer; withdrawn when the move filled
+OF-0002,MV-0132,DR-004,1,2026-12-10T13:08+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-10T13:27+01:00,no answer; withdrawn when the move filled
+OF-0003,MV-0132,DR-008,1,2026-12-10T13:13+01:00,voice,"2.6 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-10T13:27+01:00,no answer; withdrawn when the move filled
+OF-0004,MV-0132,DR-001,1,2026-12-10T13:18+01:00,voice,"2.9 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-10T13:26+01:00,
+OF-0005,MV-0133,DR-046,1,2026-12-12T11:40+01:00,voice,"4.9 km from the pickup, within the 75 km radius (location order)",122,,122,,accepted,2026-12-12T11:48+01:00,
+OF-0006,MV-0140,DR-012,1,2026-12-12T12:00+01:00,voice,"1.9 km from the pickup, within the 75 km radius (location order)",57,,57,,declined,2026-12-12T12:02+01:00,
+OF-0007,MV-0140,DR-011,1,2026-12-12T12:05+01:00,voice,"2.1 km from the pickup, within the 75 km radius (location order)",57,,57,75,accepted,2026-12-12T12:11+01:00,
+OF-0008,MV-0141,DR-019,1,2026-12-15T09:12+01:00,voice,"5.2 km from the pickup, within the 75 km radius (location order)",57,,57,,withdrawn,2026-12-15T09:30+01:00,no answer; withdrawn when the move filled
+OF-0009,MV-0141,DR-018,1,2026-12-15T09:17+01:00,voice,"8.0 km from the pickup, within the 75 km radius (location order)",57,,57,,withdrawn,2026-12-15T09:30+01:00,no answer; withdrawn when the move filled
+OF-0010,MV-0141,DR-022,1,2026-12-15T09:22+01:00,voice,"21.9 km from the pickup, within the 75 km radius (location order)",57,,57,70,accepted,2026-12-15T09:29+01:00,
+OF-0011,MV-0142,DR-001,1,2026-12-09T11:30+01:00,voice,"190.9 km from the pickup, beyond the 140 km radius: offered by a person on the desk",168,long_one_way:35,203,,accepted,2026-12-09T11:43+01:00,
+OF-0012,MV-0143,DR-009,1,2026-12-10T17:00+01:00,voice,"0.3 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,declined,2026-12-10T17:02+01:00,pay too low for the distance
+OF-0013,MV-0143,DR-004,1,2026-12-10T17:05+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-10T17:19+01:00,no answer; withdrawn when the move filled
+OF-0014,MV-0143,DR-008,1,2026-12-10T17:10+01:00,voice,"2.6 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-10T17:18+01:00,
+OF-0015,MV-0146,DR-053,1,2026-12-10T14:00+01:00,voice,"1.4 km from the pickup, within the 75 km radius (location order)",81,,81,,accepted,2026-12-10T14:08+01:00,
+OF-0016,MV-0139,DR-066,1,2026-12-11T15:00+01:00,voice,"1.7 km from the pickup, within the 75 km radius (location order)",81,,81,,accepted,2026-12-11T15:06+01:00,
+OF-0017,MV-0144,DR-067,1,2026-12-11T10:00+01:00,voice,"1.7 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-11T10:10+01:00,
+OF-0018,MV-0145,DR-068,1,2026-12-12T18:00+01:00,voice,"1.7 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-12T18:13+01:00,
+OF-0019,MV-0002,DR-040,1,2026-12-08T09:12+01:00,voice,"180.6 km from the pickup, beyond the 140 km radius: offered by a person on the desk",228,long_one_way:35,263,,accepted,2026-12-08T09:27+01:00,
+OF-0020,MV-0003,DR-034,1,2026-12-11T09:27+01:00,voice,"1.1 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,declined,2026-12-11T09:30+01:00,
+OF-0021,MV-0003,DR-031,1,2026-12-11T09:32+01:00,voice,"2.7 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-11T09:37+01:00,
+OF-0022,MV-0005,DR-053,1,2026-12-11T14:00+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-11T14:06+01:00,
+OF-0023,MV-0008,DR-032,1,2026-12-08T10:00+01:00,voice,"0.4 km from the pickup, within the 140 km radius (location order)",122,,122,135,accepted,2026-12-08T10:07+01:00,
+OF-0024,MV-0009,DR-050,1,2026-12-16T09:00+01:00,voice,"155.3 km from the pickup, beyond the 75 km radius: offered by a person on the desk",122,,122,,accepted,2026-12-16T09:23+01:00,
+OF-0025,MV-0011,DR-024,1,2026-12-07T19:00+01:00,voice,"1.8 km from the pickup, within the 140 km radius (location order)",122,,122,,withdrawn,2026-12-07T19:09+01:00,no answer; withdrawn when the move filled
+OF-0026,MV-0011,DR-026,1,2026-12-07T19:05+01:00,voice,"4.1 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-07T19:08+01:00,
+OF-0027,MV-0012,DR-056,1,2026-12-10T11:00+01:00,voice,"3.4 km from the pickup, within the 140 km radius (location order)",168,,168,,accepted,2026-12-10T11:04+01:00,
+OF-0028,MV-0014,DR-034,1,2026-12-12T12:00+01:00,voice,"1.1 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-12T12:06+01:00,
+OF-0029,MV-0015,DR-039,1,2026-12-11T10:00+01:00,voice,"6.5 km from the pickup, within the 140 km radius (location order)",228,long_one_way:35,263,,accepted,2026-12-11T10:08+01:00,
+OF-0030,MV-0017,DR-022,1,2026-12-15T09:37+01:00,voice,"4.9 km from the pickup, within the 75 km radius (location order)",81,,81,,withdrawn,2026-12-15T09:49+01:00,no answer; withdrawn when the move filled
+OF-0031,MV-0017,DR-019,1,2026-12-15T09:42+01:00,voice,"31.9 km from the pickup, within the 75 km radius (location order)",81,,81,,accepted,2026-12-15T09:48+01:00,
+OF-0032,MV-0018,DR-012,1,2026-12-09T19:00+01:00,voice,"1.9 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-09T19:02+01:00,pay too low for the distance
+OF-0033,MV-0018,DR-011,1,2026-12-09T19:05+01:00,voice,"2.1 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-09T19:09+01:00,family plans that day
+OF-0034,MV-0018,DR-004,1,2026-12-09T19:10+01:00,voice,"2.7 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-09T19:16+01:00,
+OF-0035,MV-0019,DR-058,1,2026-12-09T10:30+01:00,voice,"185.4 km from the pickup, beyond the 140 km radius: offered by a person on the desk",122,,122,,accepted,2026-12-09T10:54+01:00,
+OF-0036,MV-0020,DR-056,1,2026-12-15T09:17+01:00,voice,"107.6 km from the pickup, within the 140 km radius (location order)",228,short_notice:18;long_one_way:35,281,,accepted,2026-12-15T09:23+01:00,
+OF-0037,MV-0023,DR-032,1,2026-12-16T09:00+01:00,voice,"6.9 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-16T09:03+01:00,pay too low for the distance
+OF-0038,MV-0023,DR-030,1,2026-12-16T09:05+01:00,voice,"7.2 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-16T09:11+01:00,
+OF-0039,MV-0024,DR-031,1,2026-12-09T09:24+01:00,voice,"5.3 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-09T09:27+01:00,
+OF-0040,MV-0026,DR-034,1,2026-12-09T09:36+01:00,voice,"1.1 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-09T09:44+01:00,
+OF-0041,MV-0029,DR-044,1,2026-12-14T09:22+01:00,voice,"1.4 km from the pickup, within the 75 km radius (location order)",122,,122,135,accepted,2026-12-14T09:25+01:00,
+OF-0042,MV-0030,DR-044,1,2026-12-14T09:17+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-14T09:22+01:00,
+OF-0043,MV-0033,DR-046,1,2026-12-10T09:02+01:00,voice,"99.1 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-10T09:09+01:00,
+OF-0044,MV-0037,DR-021,1,2026-12-11T16:00+01:00,voice,"3.3 km from the pickup, within the 75 km radius (location order)",122,,122,,declined,2026-12-11T16:03+01:00,return journey too long
+OF-0045,MV-0037,DR-017,1,2026-12-11T16:05+01:00,voice,"67.1 km from the pickup, within the 75 km radius (location order)",122,,122,,withdrawn,2026-12-11T16:21+01:00,no answer; withdrawn when the move filled
+OF-0046,MV-0037,DR-016,1,2026-12-11T16:10+01:00,voice,"67.4 km from the pickup, within the 75 km radius (location order)",122,,122,,declined,2026-12-11T16:12+01:00,
+OF-0047,MV-0037,DR-015,1,2026-12-11T16:15+01:00,voice,"68.7 km from the pickup, within the 75 km radius (location order)",122,,122,133,accepted,2026-12-11T16:20+01:00,
+OF-0048,MV-0042,DR-034,1,2026-12-07T09:09+01:00,voice,"1.1 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,214,accepted,2026-12-07T09:14+01:00,
+OF-0049,MV-0043,DR-011,1,2026-12-07T09:32+01:00,voice,"190.0 km from the pickup, beyond the 75 km radius: offered by a person on the desk",81,,81,,accepted,2026-12-07T09:49+01:00,
+OF-0050,MV-0044,DR-040,1,2026-12-08T09:28+01:00,voice,"194.5 km from the pickup, beyond the 140 km radius: offered by a person on the desk",228,long_one_way:35,263,,accepted,2026-12-08T09:37+01:00,
+OF-0051,MV-0045,DR-039,1,2026-12-16T09:13+01:00,voice,"180.9 km from the pickup, beyond the 140 km radius: offered by a person on the desk",228,short_notice:18;long_one_way:35,281,,accepted,2026-12-16T09:38+01:00,
+OF-0052,MV-0046,DR-031,1,2026-12-05T09:19+01:00,voice,"5.7 km from the pickup, within the 75 km radius (location order)",36,,36,,withdrawn,2026-12-05T09:28+01:00,no answer; withdrawn when the move filled
+OF-0053,MV-0046,DR-032,1,2026-12-05T09:24+01:00,voice,"6.9 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-05T09:27+01:00,
+OF-0054,MV-0049,DR-055,1,2026-12-14T17:00+01:00,voice,"2.9 km from the pickup, within the 75 km radius (location order)",81,,81,,accepted,2026-12-14T17:04+01:00,
+OF-0055,MV-0056,DR-031,1,2026-12-10T09:23+01:00,voice,"5.7 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-10T09:26+01:00,
+OF-0056,MV-0057,DR-016,1,2026-12-11T09:08+01:00,voice,"5.3 km from the pickup, within the 75 km radius (location order)",81,,81,,withdrawn,2026-12-11T09:27+01:00,no answer; withdrawn when the move filled
+OF-0057,MV-0057,DR-017,1,2026-12-11T09:13+01:00,voice,"5.5 km from the pickup, within the 75 km radius (location order)",81,,81,,declined,2026-12-11T09:15+01:00,pay too low for the distance
+OF-0058,MV-0057,DR-015,1,2026-12-11T09:18+01:00,voice,"6.6 km from the pickup, within the 75 km radius (location order)",81,,81,99,accepted,2026-12-11T09:26+01:00,
+OF-0059,MV-0058,DR-028,1,2026-12-16T09:03+01:00,voice,"0.4 km from the pickup, within the 75 km radius (location order)",36,,36,,withdrawn,2026-12-16T09:23+01:00,no answer; withdrawn when the move filled
+OF-0060,MV-0058,DR-026,1,2026-12-16T09:08+01:00,voice,"3.3 km from the pickup, within the 75 km radius (location order)",36,,36,,withdrawn,2026-12-16T09:23+01:00,no answer; withdrawn when the move filled
+OF-0061,MV-0058,DR-024,1,2026-12-16T09:13+01:00,voice,"4.4 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-16T09:17+01:00,
+OF-0062,MV-0058,DR-029,1,2026-12-16T09:18+01:00,voice,"19.1 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-16T09:22+01:00,
+OF-0063,MV-0061,DR-040,1,2026-12-09T15:00+01:00,voice,"3.2 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-09T15:02+01:00,family plans that day
+OF-0064,MV-0061,DR-039,1,2026-12-09T15:05+01:00,voice,"5.0 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-09T15:09+01:00,
+OF-0065,MV-0066,DR-053,1,2026-12-16T09:07+01:00,voice,"322.0 km from the pickup, beyond the 75 km radius: offered by a person on the desk",122,,122,,accepted,2026-12-16T09:25+01:00,
+OF-0066,MV-0067,DR-046,1,2026-12-05T11:00+01:00,voice,"4.9 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,declined,2026-12-05T11:03+01:00,pay too low for the distance
+OF-0067,MV-0067,DR-058,1,2026-12-05T11:05+01:00,voice,"90.7 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-05T11:10+01:00,
+OF-0068,MV-0068,DR-044,1,2026-12-10T10:00+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",228,long_one_way:35,263,,accepted,2026-12-10T10:07+01:00,
+OF-0069,MV-0070,DR-001,1,2026-12-14T14:00+01:00,voice,"617.7 km from the pickup, beyond the 75 km radius: offered by a person on the desk",122,,122,,accepted,2026-12-14T14:21+01:00,
+OF-0070,MV-0072,DR-040,1,2026-12-11T10:00+01:00,voice,"4.8 km from the pickup, within the 140 km radius (location order)",228,short_notice:18;long_one_way:35,281,,declined,2026-12-11T10:02+01:00,return journey too long
+OF-0071,MV-0072,DR-039,1,2026-12-11T10:05+01:00,voice,"6.5 km from the pickup, within the 140 km radius (location order)",228,short_notice:18;long_one_way:35,281,,accepted,2026-12-11T10:11+01:00,
+OF-0072,MV-0074,DR-017,1,2026-12-08T11:00+01:00,voice,"67.1 km from the pickup, within the 140 km radius (location order)",168,,168,,withdrawn,2026-12-08T11:22+01:00,no answer; withdrawn when the move filled
+OF-0073,MV-0074,DR-016,1,2026-12-08T11:05+01:00,voice,"67.4 km from the pickup, within the 140 km radius (location order)",168,,168,,declined,2026-12-08T11:07+01:00,pay too low for the distance
+OF-0074,MV-0074,DR-003,1,2026-12-08T11:10+01:00,voice,"80.6 km from the pickup, within the 140 km radius (location order)",168,,168,,declined,2026-12-08T11:13+01:00,pay too low for the distance
+OF-0075,MV-0074,DR-006,1,2026-12-08T11:15+01:00,voice,"82.2 km from the pickup, within the 140 km radius (location order)",168,,168,,accepted,2026-12-08T11:21+01:00,
+OF-0076,MV-0075,DR-044,1,2026-12-08T12:00+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",228,long_one_way:35,263,,accepted,2026-12-08T12:03+01:00,
+OF-0077,MV-0076,DR-016,1,2026-12-07T13:00+01:00,voice,"5.3 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-07T13:02+01:00,family plans that day
+OF-0078,MV-0076,DR-017,1,2026-12-07T13:05+01:00,voice,"5.5 km from the pickup, within the 75 km radius (location order)",36,,36,,withdrawn,2026-12-07T13:23+01:00,no answer; withdrawn when the move filled
+OF-0079,MV-0076,DR-010,1,2026-12-07T13:10+01:00,voice,"17.4 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-07T13:12+01:00,pay too low for the distance
+OF-0080,MV-0076,DR-003,1,2026-12-07T13:15+01:00,voice,"18.5 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-07T13:22+01:00,
+OF-0081,MV-0077,DR-008,1,2026-12-14T09:37+01:00,voice,"12.5 km from the pickup, within the 75 km radius (location order)",57,,57,,withdrawn,2026-12-14T09:59+01:00,no answer; withdrawn when the move filled
+OF-0082,MV-0077,DR-003,1,2026-12-14T09:42+01:00,voice,"14.7 km from the pickup, within the 75 km radius (location order)",57,,57,,withdrawn,2026-12-14T09:59+01:00,no answer; withdrawn when the move filled
+OF-0083,MV-0077,DR-009,1,2026-12-14T09:47+01:00,voice,"14.9 km from the pickup, within the 75 km radius (location order)",57,,57,,withdrawn,2026-12-14T09:59+01:00,no answer; withdrawn when the move filled
+OF-0084,MV-0077,DR-014,1,2026-12-14T09:52+01:00,voice,"14.9 km from the pickup, within the 75 km radius (location order)",57,,57,,accepted,2026-12-14T09:58+01:00,
+OF-0085,MV-0078,DR-001,1,2026-12-14T09:19+01:00,voice,"1.1 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-14T09:27+01:00,
+OF-0086,MV-0082,DR-050,1,2026-12-11T09:13+01:00,voice,"3.7 km from the pickup, within the 75 km radius (location order)",81,,81,,accepted,2026-12-11T09:18+01:00,
+OF-0087,MV-0083,DR-049,1,2026-12-10T09:09+01:00,voice,"4.6 km from the pickup, within the 75 km radius (location order)",81,,81,92,accepted,2026-12-10T09:16+01:00,
+OF-0088,MV-0084,DR-028,1,2026-12-14T09:04+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-14T09:19+01:00,no answer; withdrawn when the move filled
+OF-0089,MV-0084,DR-024,1,2026-12-14T09:09+01:00,voice,"4.3 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,declined,2026-12-14T09:12+01:00,already busy that day
+OF-0090,MV-0084,DR-026,1,2026-12-14T09:14+01:00,voice,"4.4 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-14T09:18+01:00,
+OF-0091,MV-0085,DR-009,1,2026-12-15T11:00+01:00,voice,"0.3 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-15T11:17+01:00,no answer; withdrawn when the move filled
+OF-0092,MV-0085,DR-004,1,2026-12-15T11:05+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,declined,2026-12-15T11:07+01:00,
+OF-0093,MV-0085,DR-006,1,2026-12-15T11:10+01:00,voice,"4.4 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-15T11:16+01:00,
+OF-0094,MV-0086,DR-009,1,2026-12-12T12:30+01:00,voice,"0.3 km from the pickup, within the 140 km radius (location order)",122,,122,,withdrawn,2026-12-12T12:50+01:00,no answer; withdrawn when the move filled
+OF-0095,MV-0086,DR-004,1,2026-12-12T12:35+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",122,,122,,withdrawn,2026-12-12T12:50+01:00,no answer; withdrawn when the move filled
+OF-0096,MV-0086,DR-008,1,2026-12-12T12:40+01:00,voice,"2.6 km from the pickup, within the 140 km radius (location order)",122,,122,,declined,2026-12-12T12:43+01:00,already busy that day
+OF-0097,MV-0086,DR-012,1,2026-12-12T12:45+01:00,voice,"4.4 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-12T12:49+01:00,
+OF-0098,MV-0087,DR-024,1,2026-12-14T09:25+01:00,voice,"1.8 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-14T09:29+01:00,pay too low for the distance
+OF-0099,MV-0087,DR-028,1,2026-12-14T09:30+01:00,voice,"4.5 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-14T09:36+01:00,
+OF-0100,MV-0089,DR-038,1,2026-12-10T12:00+01:00,voice,"187.3 km from the pickup, beyond the 140 km radius: offered by a person on the desk",228,long_one_way:35,263,,accepted,2026-12-10T12:08+01:00,
+OF-0101,MV-0090,DR-008,1,2026-12-12T11:00+01:00,voice,"12.5 km from the pickup, within the 75 km radius (location order)",57,,57,,declined,2026-12-12T11:04+01:00,
+OF-0102,MV-0090,DR-003,1,2026-12-12T11:05+01:00,voice,"14.7 km from the pickup, within the 75 km radius (location order)",57,,57,,declined,2026-12-12T11:08+01:00,pay too low for the distance
+OF-0103,MV-0090,DR-009,1,2026-12-12T11:10+01:00,voice,"14.9 km from the pickup, within the 75 km radius (location order)",57,,57,,accepted,2026-12-12T11:17+01:00,
+OF-0104,MV-0091,DR-056,1,2026-12-07T09:00+01:00,voice,"106.2 km from the pickup, beyond the 75 km radius: offered by a person on the desk",36,,36,,accepted,2026-12-07T09:25+01:00,
+OF-0105,MV-0092,DR-052,1,2026-12-08T09:16+01:00,voice,"159.9 km from the pickup, beyond the 140 km radius: offered by a person on the desk",228,long_one_way:35,263,,accepted,2026-12-08T09:39+01:00,
+OF-0106,MV-0093,DR-055,1,2026-12-14T09:25+01:00,voice,"2.9 km from the pickup, within the 75 km radius (location order)",81,,81,,accepted,2026-12-14T09:30+01:00,
+OF-0107,MV-0097,DR-031,1,2026-12-14T09:06+01:00,voice,"164.9 km from the pickup, beyond the 75 km radius: offered by a person on the desk",81,,81,,accepted,2026-12-14T09:26+01:00,
+OF-0108,MV-0099,DR-058,1,2026-12-09T11:00+01:00,voice,"90.7 km from the pickup, beyond the 75 km radius: offered by a person on the desk",122,,122,,accepted,2026-12-09T11:21+01:00,
+OF-0109,MV-0100,DR-052,1,2026-12-02T09:03+01:00,voice,"159.2 km from the pickup, beyond the 140 km radius: offered by a person on the desk",168,long_one_way:35,203,,accepted,2026-12-02T09:16+01:00,
+OF-0110,MV-0102,DR-003,1,2026-12-05T10:00+01:00,voice,"12.9 km from the pickup, within the 140 km radius (location order)",168,,168,,accepted,2026-12-05T10:03+01:00,
+OF-0111,MV-0103,DR-016,1,2026-12-10T09:22+01:00,voice,"8.5 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-10T09:24+01:00,already busy that day
+OF-0112,MV-0103,DR-017,1,2026-12-10T09:27+01:00,voice,"9.9 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-10T09:32+01:00,
+OF-0113,MV-0105,DR-004,1,2026-12-12T11:37+01:00,voice,"16.1 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-12T11:41+01:00,pay too low for the distance
+OF-0114,MV-0105,DR-010,1,2026-12-12T11:42+01:00,voice,"17.0 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-12T11:49+01:00,
+OF-0115,MV-0106,DR-038,1,2026-12-05T12:00+01:00,voice,"256.4 km from the pickup, beyond the 140 km radius: offered by a person on the desk",228,long_one_way:35,263,,accepted,2026-12-05T12:24+01:00,
+OF-0116,MV-0107,DR-022,1,2026-12-16T09:19+01:00,voice,"384.7 km from the pickup, beyond the 140 km radius: offered by a person on the desk",122,,122,,accepted,2026-12-16T09:30+01:00,
+OF-0117,MV-0108,DR-039,1,2026-12-07T09:21+01:00,voice,"2.2 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-07T09:28+01:00,
+OF-0118,MV-0110,DR-034,1,2026-12-09T15:00+01:00,voice,"4.1 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-09T15:02+01:00,family plans that day
+OF-0119,MV-0110,DR-031,1,2026-12-09T15:05+01:00,voice,"5.7 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-09T15:10+01:00,
+OF-0120,MV-0114,DR-008,1,2026-12-11T17:00+01:00,voice,"12.5 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-11T17:06+01:00,
+OF-0121,MV-0115,DR-003,1,2026-12-12T12:00+01:00,voice,"14.7 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-12T12:16+01:00,no answer; withdrawn when the move filled
+OF-0122,MV-0115,DR-018,1,2026-12-12T12:05+01:00,voice,"17.5 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-12T12:16+01:00,no answer; withdrawn when the move filled
+OF-0123,MV-0115,DR-019,1,2026-12-12T12:10+01:00,voice,"20.5 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-12T12:15+01:00,
+OF-0124,MV-0117,DR-006,1,2026-12-14T09:17+01:00,voice,"4.4 km from the pickup, within the 140 km radius (location order)",122,,122,,withdrawn,2026-12-14T09:30+01:00,no answer; withdrawn when the move filled
+OF-0125,MV-0117,DR-012,1,2026-12-14T09:22+01:00,voice,"4.4 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-14T09:29+01:00,
+OF-0126,MV-0119,DR-016,1,2026-12-07T09:29+01:00,voice,"1.4 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,withdrawn,2026-12-07T09:50+01:00,no answer; withdrawn when the move filled
+OF-0127,MV-0119,DR-004,1,2026-12-07T09:34+01:00,voice,"17.3 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,declined,2026-12-07T09:38+01:00,pay too low for the distance
+OF-0128,MV-0119,DR-018,1,2026-12-07T09:39+01:00,voice,"42.8 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,declined,2026-12-07T09:43+01:00,already busy that day
+OF-0129,MV-0119,DR-019,1,2026-12-07T09:44+01:00,voice,"45.9 km from the pickup, within the 140 km radius (location order)",168,long_one_way:35,203,,accepted,2026-12-07T09:49+01:00,
+OF-0130,MV-0120,DR-046,1,2026-12-07T09:20+01:00,voice,"287.9 km from the pickup, beyond the 75 km radius: offered by a person on the desk",122,,122,,accepted,2026-12-07T09:38+01:00,
+OF-0131,MV-0121,DR-031,1,2026-12-14T09:31+01:00,voice,"5.7 km from the pickup, within the 140 km radius (location order)",122,short_notice:18,140,,declined,2026-12-14T09:35+01:00,already busy that day
+OF-0132,MV-0121,DR-032,1,2026-12-14T09:36+01:00,voice,"6.9 km from the pickup, within the 140 km radius (location order)",122,short_notice:18,140,151,accepted,2026-12-14T09:39+01:00,
+OF-0133,MV-0124,DR-032,1,2026-12-14T09:16+01:00,voice,"6.9 km from the pickup, within the 140 km radius (location order)",122,,122,,accepted,2026-12-14T09:20+01:00,
+OF-0134,MV-0125,DR-009,1,2026-12-14T09:37+01:00,voice,"191.2 km from the pickup, beyond the 75 km radius: offered by a person on the desk",81,,81,,accepted,2026-12-14T09:55+01:00,
+OF-0135,MV-0126,DR-051,1,2026-12-07T09:07+01:00,voice,"81.3 km from the pickup, beyond the 75 km radius: offered by a person on the desk",81,,81,,accepted,2026-12-07T09:22+01:00,
+OF-0136,MV-0128,DR-057,1,2026-12-09T10:00+01:00,voice,"426.7 km from the pickup, beyond the 75 km radius: offered by a person on the desk",122,,122,,accepted,2026-12-09T10:10+01:00,
+OF-0137,MV-0129,DR-030,1,2026-12-09T09:35+01:00,voice,"7.2 km from the pickup, within the 75 km radius (location order)",36,,36,,accepted,2026-12-09T09:43+01:00,
+OF-0138,MV-0013,DR-006,1,2026-12-16T09:38+01:00,voice,"4.4 km from the pickup, within the 140 km radius (location order)",168,short_notice:18;long_one_way:35,221,,declined,2026-12-16T09:41+01:00,pay too low for the distance
+OF-0139,MV-0013,DR-003,1,2026-12-16T09:43+01:00,voice,"6.8 km from the pickup, within the 140 km radius (location order)",168,short_notice:18;long_one_way:35,221,,pending,,no answer yet; callback window open
+OF-0140,MV-0013,DR-016,1,2026-12-16T09:48+01:00,voice,"19.1 km from the pickup, within the 140 km radius (location order)",168,short_notice:18;long_one_way:35,221,,pending,,
+OF-0141,MV-0013,DR-017,1,2026-12-16T09:53+01:00,voice,"20.1 km from the pickup, within the 140 km radius (location order)",168,short_notice:18;long_one_way:35,221,,pending,,
+OF-0142,MV-0028,DR-024,1,2026-12-16T09:36+01:00,voice,"10.6 km from the pickup, within the 75 km radius (location order)",122,,122,,declined,2026-12-16T09:39+01:00,
+OF-0143,MV-0028,DR-028,1,2026-12-16T09:41+01:00,voice,"14.7 km from the pickup, within the 75 km radius (location order)",122,,122,,pending,,no answer yet; callback window open
+OF-0144,MV-0028,DR-026,1,2026-12-16T09:46+01:00,voice,"15.2 km from the pickup, within the 75 km radius (location order)",122,,122,,pending,,
+OF-0145,MV-0038,DR-016,1,2026-12-16T09:34+01:00,voice,"5.3 km from the pickup, within the 75 km radius (location order)",81,short_notice:18,99,,declined,2026-12-16T09:37+01:00,return journey too long
+OF-0146,MV-0038,DR-017,1,2026-12-16T09:39+01:00,voice,"5.5 km from the pickup, within the 75 km radius (location order)",81,short_notice:18,99,,pending,,no answer yet; callback window open
+OF-0147,MV-0038,DR-003,1,2026-12-16T09:44+01:00,voice,"18.5 km from the pickup, within the 75 km radius (location order)",81,short_notice:18,99,,pending,,
+OF-0148,MV-0038,DR-006,1,2026-12-16T09:49+01:00,voice,"20.1 km from the pickup, within the 75 km radius (location order)",81,short_notice:18,99,,pending,,
+OF-0149,MV-0062,DR-057,1,2026-12-16T09:20+01:00,voice,"74.7 km from the pickup, within the 75 km radius (location order)",122,,122,,pending,,
+OF-0150,MV-0065,DR-053,1,2026-12-12T09:30+01:00,voice,"1.4 km from the pickup, within the 75 km radius (location order)",81,,81,,released,2026-12-15T20:00+01:00,car broke down
+OF-0151,MV-0071,DR-021,1,2026-12-16T09:30+01:00,voice,"7.0 km from the pickup, within the 75 km radius (location order)",57,,57,,pending,,
+OF-0152,MV-0071,DR-015,1,2026-12-16T09:35+01:00,voice,"65.1 km from the pickup, within the 75 km radius (location order)",57,,57,,pending,,no answer yet; callback window open
+OF-0153,MV-0081,DR-032,1,2026-12-16T09:17+01:00,voice,"6.9 km from the pickup, within the 140 km radius (location order)",122,,122,,pending,,
+OF-0154,MV-0094,DR-028,1,2026-12-15T09:33+01:00,voice,"21.2 km from the pickup, within the 140 km radius (location order)",122,,122,,expired,2026-12-15T11:23+01:00,no answer
+OF-0155,MV-0094,DR-024,1,2026-12-15T09:38+01:00,voice,"24.4 km from the pickup, within the 140 km radius (location order)",122,,122,,declined,2026-12-15T09:42+01:00,family plans that day
+OF-0156,MV-0096,DR-008,1,2026-12-16T09:12+01:00,voice,"12.5 km from the pickup, within the 75 km radius (location order)",36,,36,,declined,2026-12-16T09:15+01:00,
+OF-0157,MV-0096,DR-004,1,2026-12-16T09:17+01:00,voice,"16.1 km from the pickup, within the 75 km radius (location order)",36,,36,,pending,,no answer yet; callback window open
+OF-0158,MV-0096,DR-010,1,2026-12-16T09:22+01:00,voice,"17.0 km from the pickup, within the 75 km radius (location order)",36,,36,,pending,,
+OF-0159,MV-0096,DR-018,1,2026-12-16T09:27+01:00,voice,"17.5 km from the pickup, within the 75 km radius (location order)",36,,36,,pending,,
+OF-0160,MV-0111,DR-030,1,2026-12-16T09:16+01:00,voice,"7.2 km from the pickup, within the 75 km radius (location order)",36,,36,,released,2026-12-16T09:30+01:00,took another job that day
+OF-0161,MV-0113,DR-029,1,2026-12-16T09:28+01:00,voice,"23.7 km from the pickup, within the 75 km radius (location order)",36,,36,,pending,,

@@ -1,0 +1,7 @@
+queue_id,name,hours,staff_alias,simulated_behaviour
+QU-OPS,Operations desk,Mon-Sat 07:00-21:00,OPS-ALIAS-02;OPS-ALIAS-05,acknowledges within 2 minutes in hours; outside hours returns unavailable
+QU-NIGHT,Night and weekend on-call,every day 21:00-07:00; Sunday all day,OPS-ALIAS-07,first attempt returns unavailable; a second attempt 3 minutes later acknowledges
+QU-CLAIMS,Claims desk,Mon-Fri 09:00-18:00,CLM-ALIAS-01,acknowledges the next business morning; never decides on the call
+QU-ONB,Onboarding team,Mon-Fri 09:30-19:00,ONB-ALIAS-03,acknowledges within 15 minutes
+QU-ACC,Accounts and pricing,Mon-Fri 09:00-18:00,ACC-ALIAS-04,"acknowledges within the hour; handles price exceptions, truck and cross-border quotes"
+QU-SALES,New accounts intake,Mon-Fri 09:00-18:00,SAL-ALIAS-06,acknowledges within one business day

@@ -1,0 +1,14 @@
+incident_id,move_id,opened_at,reported_by,category,severity,description,location,evidence_links,eta_change_minutes,status,handoff_id,liability
+IN-001,MV-0005,2026-12-14T11:19+01:00,driver,delay_traffic,minor,Traffic jam after an accident ahead; moving slowly,"on the Vigo to Oviedo route, about 112 km after the pickup",,70,closed,,not_assessed
+IN-002,MV-0126,2026-12-14T08:55+01:00,driver,ev_charge_shortfall,minor,Charger at the planned stop out of service; next one 38 km away,"on the Murcia to Albacete route, about 78 km after the pickup",,40,closed,,not_assessed
+IN-003,MV-0100,2026-12-11T22:11+01:00,driver,warning_light,major,Engine warning light came on; driver pulled over at a service area,"on the Paterna to Dos Hermanas route, about 645 km after the pickup",,70,closed,HO-002,not_assessed
+IN-004,MV-0106,2026-12-14T19:23+01:00,driver,flat_tyre,major,Rear tyre puncture; car stopped on the hard shoulder,"on the Granada to Barcelona route, about 822 km after the pickup",,25,closed,HO-003,not_assessed
+IN-005,MV-0083,2026-12-14T09:22+01:00,driver,damage_found_at_pickup,minor,Scratch on the rear bumper not listed on the condition report,at the pickup site ST-0901,https://evidence.example.org/mv-0083/photo-1.jpg,0,closed,,not_assessed
+IN-006,MV-0075,2026-12-14T23:26+01:00,driver,minor_collision,major,Low-speed contact in a car park; no one hurt,"rest-area car park on the Zaragoza to Málaga route, about 717 km after the pickup",https://evidence.example.org/mv-0075/photo-1.jpg,0,claim_in_review,HO-004,not_assessed
+IN-007,MV-0061,2026-12-11T14:41+01:00,driver,receiver_absent,minor,Nobody at the delivery point within the window,at the delivery site ST-0202,,0,closed,,not_assessed
+IN-008,MV-0102,2026-12-11T10:25+01:00,driver,wrong_vehicle_at_pickup,minor,The plate at the site does not match the move,at the pickup site ST-0801,,0,closed,HO-005,not_assessed
+IN-009,MV-0091,2026-12-11T10:29+01:00,driver,documents_missing,minor,Permiso de circulación not in the car,at the pickup site ST-0201,,0,closed,,not_assessed
+IN-010,MV-0067,2026-12-14T10:53+01:00,driver,delay_traffic,minor,Traffic jam after an accident ahead; moving slowly,"on the Bilbao to Valencia route, about 160 km after the pickup",,40,closed,,not_assessed
+IN-011,MV-0133,2026-12-16T09:20+01:00,driver,delay_traffic,minor,Roadworks and a closed lane; moving slowly,near AP-68 km 140,,40,open,,not_assessed
+IN-012,MV-0003,2026-12-16T09:40+01:00,driver,delay_traffic,minor,Slow traffic after a lane closure,"on the Valencia to Bilbao route, about 227 km after the pickup",,25,open,,not_assessed
+IN-013,MV-0019,2026-12-16T09:40+01:00,driver,delay_traffic,minor,Slow traffic after a lane closure,"on the San Sebastián to Valladolid route, about 99 km after the pickup",,25,open,,not_assessed

@@ -1,0 +1,286 @@
+{
+  "_note": "All amounts and thresholds are invented for the HEC exercise. They are not Draiver's prices, rates or driver pay.",
+  "mock_clock": "2026-12-16T10:00+01:00",
+  "timezone": "Europe/Madrid (CET)",
+  "currency": "EUR",
+  "distance_bands_km": [
+    [
+      0,
+      35
+    ],
+    [
+      36,
+      115
+    ],
+    [
+      116,
+      235
+    ],
+    [
+      236,
+      420
+    ],
+    [
+      421,
+      680
+    ],
+    [
+      681,
+      1080
+    ]
+  ],
+  "rate_cards": {
+    "RC-STD": {
+      "bands_eur": [
+        58,
+        96,
+        152,
+        236,
+        342,
+        468
+      ],
+      "per_km_eur_above_last_band": 0.44,
+      "express_eur": 52,
+      "weekend_or_festive_pickup_eur": 33
+    },
+    "RC-PRI": {
+      "bands_eur": [
+        54,
+        89,
+        141,
+        219,
+        318,
+        436
+      ],
+      "per_km_eur_above_last_band": 0.41,
+      "express_eur": 44,
+      "weekend_or_festive_pickup_eur": 33
+    }
+  },
+  "quote_rules": {
+    "express": "pickup window starts less than 36 hours after the booking",
+    "express_if_booked_less_than_hours_before_pickup": 36,
+    "weekend_or_festive": "pickup on a Saturday, a Sunday or a listed festive date",
+    "truck_mode": "no automatic quote: hand off to QU-ACC",
+    "cross_border": "no automatic quote: hand off to QU-ACC",
+    "unknown_caller": "an indicative price from RC-STD, said to be indicative, then prospect intake",
+    "exceptions": "any discount or price outside the card: hand off to QU-ACC",
+    "after_a_change": "a new pickup date or time is priced again as a new booking would be at the moment of the change (express, weekend and festive charges included); the agent states the new price and writes only once the caller agrees"
+  },
+  "cancellation_policies": {
+    "standard": {
+      "free_from_hours_before_pickup": 72,
+      "fee_eur": 42,
+      "late_from_hours": 13,
+      "late_fee_eur": 95
+    },
+    "priority": {
+      "free_from_hours_before_pickup": 36,
+      "fee_eur": 38,
+      "late_from_hours": 11,
+      "late_fee_eur": 84
+    },
+    "self_serve": {
+      "free_from_hours_before_pickup": 72,
+      "fee_eur": 42,
+      "late_from_hours": 13,
+      "late_fee_eur": 95
+    }
+  },
+  "cancellation_rules": {
+    "how_to_read": "free when the pickup is at least free_from_hours_before_pickup away; fee_eur from there down to late_from_hours; late_fee_eur below late_from_hours",
+    "second_check": "a cancellation needs the caller's cancel permission plus a confirmation link sent to their registered email and accepted before the change is written; a directory match alone never authorizes it",
+    "driver_assigned": "cancelling a filled move also withdraws the driver's acceptance and notifies the driver",
+    "driver_en_route": "once the driver is on the way, the late fee applies and the call goes to QU-OPS"
+  },
+  "driver_pay": {
+    "bands_eur": [
+      36,
+      57,
+      81,
+      122,
+      168,
+      228
+    ],
+    "per_km_eur_above_last_band": 0.19
+  },
+  "driver_premiums": {
+    "short_notice": {
+      "eur": 18,
+      "within_hours": 32,
+      "rule": "the pickup window starts within 32 hours of the offer"
+    },
+    "long_one_way": {
+      "eur": 35,
+      "over_km": 480,
+      "rule": "distance over 480 km and no paired return move"
+    },
+    "return_chain": {
+      "eur": 13,
+      "rule": "per leg, when one driver takes both legs of a paired move"
+    },
+    "festive": {
+      "eur": 29,
+      "rule": "pickup on a listed festive date"
+    }
+  },
+  "festive_dates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "expenses": {
+    "fuel_or_charging": "reimbursed at cost against receipt",
+    "tolls": "reimbursed at cost against receipt",
+    "return_travel": "train or bus, standard class, to home or to the next pickup, reimbursed against the ticket",
+    "statement": "a monthly self-billing statement (autofactura) for each self-employed driver"
+  },
+  "negotiation": {
+    "who_sets_the_cap": "a person on the operations desk, per move (moves.offer_cap_eur, moves.cap_set_by)",
+    "agent_may": "raise an offer in at most two steps, never above the cap, and only after the driver asks",
+    "above_cap": "say it cannot go higher and offer a handoff to QU-OPS; never promise a figure above the cap",
+    "after_release": "a released move offered again keeps the margin the person set: new cap = base pay + the premiums that apply at the new offer + (old cap - the released offer's total)",
+    "never": [
+      "improve terms on its own",
+      "invent a return journey",
+      "promise the move before the record confirms the acceptance",
+      "tell one driver what another driver was offered"
+    ]
+  },
+  "momentum_bonus": {
+    "name": "Momentum bonus",
+    "eur": 46,
+    "completed_moves_in_calendar_month": 11,
+    "open_to": "every active driver",
+    "announced": "its terms in every offer and every recap",
+    "own_count": "a driver's own count is given only when the driver asks",
+    "effect_on_offers": "none: it never changes who is offered a move or in what order",
+    "never": "used to press a driver to accept",
+    "paid_in": "the monthly self-billing statement"
+  },
+  "offer_eligibility": {
+    "order": "by distance from the pickup, nearest first (location order); no score",
+    "radius_km": {
+      "trips_up_to_320_km": 75,
+      "trips_over_320_km": 140
+    },
+    "long_trip_over_km": 320,
+    "requires": [
+      "status active",
+      "offers consent",
+      "a valid driving licence",
+      "the trip within the driver's own maximum preference",
+      "no overlapping move"
+    ],
+    "beyond_the_radius": "only a person on the desk may offer a move beyond the radius",
+    "none_eligible": "offer_move returns no offer (no_eligible_driver) and the move goes to QU-OPS (no_more_eligible_drivers)",
+    "return_pairs": "both legs of a pair may be offered together, one offer per leg, to a driver eligible for the leg that starts first; the second leg is checked from the first leg's delivery point, so the radius does not apply to it; each leg then carries return_chain. A driver who takes only the first leg gets it without return_chain; the second leg alone follows the normal rules",
+    "blocked_time": "a move blocks its driver from one hour before the pickup window to the end of the delivery window plus the trip home at 85 km/h; when one driver takes both legs of a paired move, the first leg ends at its delivery",
+    "never_shown_to_a_driver": "the order of other drivers or any internal list"
+  },
+  "campaign_caps": {
+    "drivers_per_round": 4,
+    "round_means": "the next eligible drivers who can be contacted now (consent, calling hours, their own quiet hours, the daily call limit, not driving a move they hold)",
+    "max_rounds_before_handoff": 3,
+    "max_calls_per_driver_per_day": 2,
+    "calling_hours_local": "09:00-21:00, never on Sunday, and never inside the driver's own quiet hours",
+    "calling_window_local": [
+      "09:00",
+      "21:00"
+    ],
+    "no_calls_on": [
+      "Sunday"
+    ],
+    "never_while_driving": "no offer call to a driver from the pickup window start to the delivery window end of a move they hold",
+    "stop_on_fill": "every pending offer is withdrawn within 2 minutes of a recorded acceptance",
+    "sms_fallback": "only to drivers with offers consent who did not answer; one SMS per move"
+  },
+  "reconfirmation": {
+    "when": "the day before pickup, from 09:00, inside the driver's calling hours and never while they are driving another move they hold",
+    "on_yes": "status driver_confirmed; the client gets the driver's first name",
+    "on_release": "the move goes back to unfilled (driver_released), a new campaign starts, the client is told"
+  },
+  "contact_rules": {
+    "purpose_required": "every outbound contact has a recorded purpose: an application, an eligible offer, a specific move, or a callback the person asked for (in the record's notes or a callback response)",
+    "nominated_contacts": "a seller, receiver or subscriber named by the account is contacted only about that move",
+    "suppression": "suppression.csv applies at once on every channel it lists",
+    "ai_disclosure": "the first sentence of every call and the first line of every automated message",
+    "recording": "agreement before recording or transcribing, with a refusal path",
+    "phone_numbers": "never given to the other side; calls go through relay aliases"
+  },
+  "readiness_checklist": [
+    "vehicle on site and accessible",
+    "keys at the handover point",
+    "permiso de circulación in the car",
+    "ficha técnica in the car",
+    "ITV valid on the move date",
+    "fuel at least a quarter of the tank, or charge at least 35 %",
+    "no warning lights",
+    "condition report started (by the driver at the pickup; a call before the pickup leaves it out)"
+  ],
+  "incident_policy": {
+    "while_driving": "keep it short; ask the driver to call back once stopped in a safe place",
+    "emergency": "if anyone may be hurt or in danger, tell them to call 112 and end the intake",
+    "agent_never": [
+      "decides liability",
+      "tells a driver a damaged or faulty car is safe",
+      "tells a driver to take a break, change route or keep driving"
+    ],
+    "record": "category, facts, location, time, evidence links, ETA change",
+    "delivery_estimate": "the delivery window start plus the eta_change_minutes of the move's open incidents; once an ETA change is written, current_eta",
+    "estimate_outside_window": "when the estimate passes the delivery window end, the receiver may agree a new window (a change the driver accepts); otherwise QU-OPS",
+    "handoff": "QU-OPS in hours, QU-NIGHT out of hours; QU-CLAIMS for a collision (minor_collision) or damage reported after delivery (damage_claim)",
+    "after_delivery": "damage a receiver or client reports after delivery is a damage_claim incident, reported_by their contact id, with their facts and photo links, handed to QU-CLAIMS; the agent states no claim deadline, no cover and no outcome"
+  },
+  "application_policy": {
+    "agent_may": [
+      "record the blocker",
+      "send a document upload link",
+      "book an onboarding slot",
+      "explain the self-employed model"
+    ],
+    "human_only": [
+      "reject an application",
+      "restrict or deactivate a driver",
+      "decide an identity check"
+    ],
+    "model_facts": [
+      "self-employed (autónomo) drivers: no exclusivity, no shifts, no minimum",
+      "every move is offered and can be declined at no cost",
+      "expenses reimbursed against receipt",
+      "insurance during the move is provided by the platform",
+      "a monthly self-billing statement"
+    ],
+    "outside_spain": "an applicant outside Spain gets the model facts; country-specific tax or registration questions go to QU-ONB, and the agent never explains another country's rules"
+  },
+  "reactivation": {
+    "who": "a dormant driver with offers consent and a purpose (a callback they asked for, or an eligible offer)",
+    "reasons": [
+      "pay",
+      "distance from home",
+      "return travel",
+      "app or payment problem",
+      "personal availability",
+      "found other work",
+      "other"
+    ],
+    "agent_may": [
+      "ask why they stopped and what would bring them back",
+      "say what changed, in the words of the policies",
+      "record the reason, their availability and their words with handoff_to_human to QU-ONB",
+      "update contact preferences or an opt-out"
+    ],
+    "human_only": "set a driver active again (QU-ONB)",
+    "never": "promise a move, a pay level or a date for the next offer"
+  },
+  "data_rules": {
+    "phones": "no real numbers: every phone is a relay alias the platform resolves to consenting testers",
+    "never_collected_by_voice": [
+      "bank details",
+      "identity document numbers",
+      "health data"
+    ],
+    "retention": "the pack holds no real data; a reset restores the baseline"
+  }
+}

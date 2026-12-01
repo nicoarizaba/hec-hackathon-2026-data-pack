@@ -1,0 +1,15 @@
+account_id,name,type,tier,rate_card,language,bulk_booking_enabled,cancellation_policy,email_domain,status
+AC-01,Grupo Motor Valtierra,dealer_group,priority,RC-PRI,es,true,priority,valtierra.example.com,active
+AC-02,Autos Brisamar,independent_dealer,standard,RC-STD,es,false,standard,brisamar.example.com,active
+AC-03,Rentacar Cierzo,rental_network,priority,RC-PRI,es,true,priority,cierzo.example.com,active
+AC-04,Meridia Flota Leasing,leasing_company,priority,RC-PRI,es,true,priority,meridia.example.com,active
+AC-05,Subastas Alcántara Remarketing,remarketing,standard,RC-STD,es,true,standard,alcantara.example.com,active
+AC-06,Carrocerías Ondarreta,bodyshop,self_serve,RC-STD,es,false,self_serve,ondarreta.example.com,active
+AC-07,Ocasión Turia Motor,independent_dealer,self_serve,RC-STD,es,false,self_serve,turiamotor.example.com,active
+AC-08,Compra Directa Vehículos,online_car_buyer,priority,RC-PRI,es,true,priority,compradirecta.example.com,active
+AC-09,Flotas Campoverde,fleet_operator,standard,RC-STD,es,false,standard,campoverde.example.com,active
+AC-10,Grupo Brétema Automoción,dealer_group,standard,RC-STD,es,true,standard,bretema.example.com,active
+AC-11,Ampérica Suscripción Eléctrica,ev_subscription,standard,RC-STD,es,false,standard,amperica.example.com,active
+AC-12,Giralda Automoción,dealer_group,standard,RC-STD,es,false,standard,giralda.example.com,active
+RX-01,Garage des Minimes Occasions,external_receiver,none,,fr,false,,garagedesminimes.example.com,active
+RX-02,Stand Ribeira Automóveis,external_receiver,none,,pt,false,,standribeira.example.com,active

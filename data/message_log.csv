@@ -1,0 +1,5 @@
+message_id,at,channel,to,about,template,status
+MS-0001,2026-12-14T17:20+01:00,email,CT-061,MV-0131,booking_confirmation,delivered
+MS-0002,2026-12-11T15:25+01:00,sms,DR-066,MV-0139,offer_recap,delivered
+MS-0003,2026-12-16T09:00+01:00,sms,DR-066,MV-0139,t24_reconfirmation_request,delivered_no_reply
+MS-0004,2026-12-07T18:06+01:00,sms,AP-027,AP-027,document_upload_link,delivered

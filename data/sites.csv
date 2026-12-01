@@ -1,0 +1,58 @@
+site_id,account_id,name,type,city,country,address,lat,lon,opening_hours,language,key_handover,access_notes
+ST-0101,AC-01,"Valtierra Madrid Norte, exposición",showroom,Madrid,ES,"Carretera de Circunvalación 123, Madrid",40.39137,-3.72151,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,
+ST-0102,AC-01,Valtierra taller central,workshop,Madrid,ES,"Polígono Industrial Las Arenas, nave 14, Madrid",40.42383,-3.73009,Mon-Fri 08:00-18:00,es,workshop key cabinet,Truck access only before 10:00
+ST-0103,AC-01,Valtierra Toledo,showroom,Toledo,ES,"Carretera de Circunvalación 82, Toledo",39.86299,-4.03879,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,
+ST-0104,AC-01,Valtierra Guadalajara,showroom,Guadalajara,ES,"Carretera de Circunvalación 37, Guadalajara",40.64224,-3.14722,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,Badge needed after 18:00
+ST-0105,AC-01,Valtierra campa de usados,compound,San Fernando de Henares,ES,"Camino de la Campa 126, San Fernando de Henares",40.43013,-3.55479,Mon-Fri 07:30-17:30,es,compound gatehouse,
+ST-0201,AC-02,"Autos Brisamar, exposición",showroom,Málaga,ES,"Carretera de Circunvalación 15, Málaga",36.72409,-4.39307,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,
+ST-0202,AC-02,"Autos Brisamar, nave de preparación",workshop,Málaga,ES,"Polígono Industrial El Sur, calle B 134, Málaga",36.69754,-4.43757,Mon-Fri 08:00-18:00,es,workshop key cabinet,No street parking
+ST-0301,AC-03,Cierzo Zaragoza estación,branch,Zaragoza,ES,"Plaza de la Estación 13, Zaragoza",41.66712,-0.91301,Mon-Sun 07:00-23:00,es,branch counter,Ask for the vehicle at gate 2
+ST-0302,AC-03,Cierzo Barcelona aeropuerto,airport_branch,El Prat de Llobregat,ES,"Terminal de llegadas, aparcamiento P 77, El Prat de Llobregat",41.30056,2.09127,Mon-Sun 06:00-24:00,es,branch counter,Badge needed after 18:00
+ST-0303,AC-03,Cierzo Bilbao centro,branch,Bilbao,ES,"Plaza de la Estación 92, Bilbao",43.27772,-2.94256,Mon-Sun 07:00-23:00,es,branch counter,
+ST-0304,AC-03,Cierzo Valencia estación,branch,Valencia,ES,"Plaza de la Estación 115, Valencia",39.44883,-0.38055,Mon-Sun 07:00-23:00,es,branch counter,Badge needed after 18:00
+ST-0305,AC-03,Cierzo Málaga aeropuerto,airport_branch,Málaga,ES,"Terminal de llegadas, aparcamiento P 138, Málaga",36.74102,-4.42315,Mon-Sun 06:00-24:00,es,branch counter,
+ST-0401,AC-04,Meridia sede y entregas,hub,Madrid,ES,"Polígono Empresarial, nave 103, Madrid",40.44304,-3.69956,Mon-Fri 08:00-19:00; Sat 09:00-13:00,es,reception desk,
+ST-0402,AC-04,Meridia devoluciones Sur,hub,Dos Hermanas,ES,"Avenida de la Logística 115, Dos Hermanas",37.29446,-5.90865,Mon-Fri 08:00-19:00; Sat 09:00-13:00,es,reception desk,
+ST-0403,AC-04,Meridia devoluciones Levante,hub,Paterna,ES,"Calle del Transporte 151, Paterna",39.49441,-0.42302,Mon-Fri 08:00-19:00; Sat 09:00-13:00,es,reception desk,No street parking
+ST-0404,AC-04,Meridia devoluciones Nordeste,hub,Sabadell,ES,"Calle del Transporte 134, Sabadell",41.54016,2.09475,Mon-Fri 08:00-19:00; Sat 09:00-13:00,es,reception desk,No street parking
+ST-0501,AC-05,Alcántara campa Valladolid,compound,Valladolid,ES,"Polígono Logístico, parcela 3, Valladolid",41.62897,-4.70985,Mon-Fri 07:30-17:30,es,compound gatehouse,Badge needed after 18:00
+ST-0502,AC-05,Alcántara campa Madrid Sur,compound,Fuenlabrada,ES,"Camino de la Campa 122, Fuenlabrada",40.27225,-3.77013,Mon-Fri 07:30-17:30,es,compound gatehouse,
+ST-0601,AC-06,Carrocerías Ondarreta,bodyshop,San Sebastián,ES,"Polígono Ugaldetxo, pabellón 131, San Sebastián",43.30357,-1.95748,Mon-Fri 08:30-13:30 and 15:00-19:00,es,workshop office,Truck access only before 10:00
+ST-0701,AC-07,Ocasión Turia Motor,showroom,Valencia,ES,"Avenida de Andalucía 9, Valencia",39.49789,-0.37845,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,
+ST-0801,AC-08,Compra Directa centro de recepción,hub,Getafe,ES,"Polígono Empresarial, nave 48, Getafe",40.31347,-3.75556,Mon-Fri 08:00-19:00; Sat 09:00-13:00,es,reception desk,Ask for the vehicle at gate 2
+ST-0802,AC-08,Compra Directa punto Barcelona,hub,Barcelona,ES,"Polígono Empresarial, nave 118, Barcelona",41.3969,2.15434,Mon-Fri 08:00-19:00; Sat 09:00-13:00,es,reception desk,Ask for the vehicle at gate 2
+ST-0901,AC-09,Campoverde base Murcia,fleet_base,Murcia,ES,"Carretera Nacional, km 153, Murcia",38.02196,-1.13605,Mon-Sat 06:30-15:00,es,base office,
+ST-0902,AC-09,Campoverde base Albacete,fleet_base,Albacete,ES,"Polígono Agroalimentario, parcela 52, Albacete",38.98924,-1.85168,Mon-Sat 06:30-15:00,es,base office,
+ST-1001,AC-10,Brétema Vigo,showroom,Vigo,ES,"Avenida de la Constitución 45, Vigo",42.2656,-8.73885,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,
+ST-1002,AC-10,Brétema A Coruña,showroom,A Coruña,ES,"Avenida de la Constitución 161, A Coruña",43.36693,-8.4068,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,
+ST-1003,AC-10,Brétema Oviedo,showroom,Oviedo,ES,"Calle de la Industria 116, Oviedo",43.36772,-5.86905,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,
+ST-1101,AC-11,Ampérica Valencia,ev_hub,Valencia,ES,"Avenida de la Innovación 169, Valencia",39.45269,-0.35004,Mon-Sat 07:30-21:00,es,"key locker, code by SMS",Truck access only before 10:00
+ST-1102,AC-11,Ampérica Barcelona,ev_hub,Barcelona,ES,"Avenida de la Innovación 4, Barcelona",41.35979,2.16676,Mon-Sat 07:30-21:00,es,"key locker, code by SMS",Badge needed after 18:00
+ST-1201,AC-12,Giralda Sevilla,showroom,Sevilla,ES,"Carretera de Circunvalación 54, Sevilla",37.38029,-5.99803,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,Ask for the vehicle at gate 2
+ST-1202,AC-12,Giralda Córdoba,showroom,Córdoba,ES,"Calle de la Industria 82, Córdoba",37.89658,-4.75787,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,
+ST-1203,AC-12,Giralda Granada,showroom,Granada,ES,"Carretera de Circunvalación 37, Granada",37.15749,-3.60262,Mon-Fri 09:00-14:00 and 16:00-20:00; Sat 10:00-14:00,es,reception desk,Badge needed after 18:00
+ST-R101,RX-01,Garage des Minimes Occasions,receiver,Toulouse,FR,"Avenue des Minimes 76, Toulouse",43.61716,1.44892,Mon-Fri 09:00-12:00 and 14:00-19:00,fr,reception desk,
+ST-R201,RX-02,Stand Ribeira Automóveis,receiver,Porto,PT,"Rua da Ribeira 102, Porto",41.16833,-8.65,Mon-Fri 09:00-12:00 and 14:00-19:00,pt,reception desk,
+PA-01,AC-08,Private address,private_address,Alcalá de Henares,ES,"Calle de Santiago 14, 3.º B",40.50631,-3.33646,by appointment,es,owner in person,
+PA-02,AC-11,Private address,private_address,Valencia,ES,"Calle de Cuba 18, 4.º",39.44136,-0.40563,by appointment,es,owner in person,
+PA-03,AC-11,Private address,private_address,El Prat de Llobregat,ES,"Carrer de Jaume Casanovas 94, bajos",41.31737,2.07121,by appointment,es,owner in person,
+PA-04,AC-11,Private address,private_address,Paterna,ES,"Avenida Vicente Mortes 166, 5.º D",39.49449,-0.45199,by appointment,es,owner in person,
+PA-05,AC-11,Private address,private_address,Barcelona,ES,"Carrer de Sants 18, 1.º 2.ª",41.38736,2.17346,by appointment,es,owner in person,
+PA-06,AC-08,Private address,private_address,Barcelona,ES,"Carrer de Sants 42, 1.º 2.ª",41.39564,2.16559,by appointment,es,owner in person,
+PA-07,AC-11,Private address,private_address,El Prat de Llobregat,ES,"Carrer de Jaume Casanovas 68, 1.º 2.ª",41.31133,2.11082,by appointment,es,owner in person,
+PA-08,AC-11,Private address,private_address,Valencia,ES,"Calle de Jesús 179, 3.º",39.46789,-0.38613,by appointment,es,owner in person,
+PA-09,AC-11,Private address,private_address,Sabadell,ES,"Carrer de Gràcia 223, 4.º 4.ª",41.54177,2.11043,by appointment,es,owner in person,
+PA-10,AC-11,Private address,private_address,El Prat de Llobregat,ES,"Avinguda de la Verge de Montserrat 105, 2.º 3.ª",41.34084,2.08393,by appointment,es,owner in person,
+PA-11,AC-11,Private address,private_address,Paterna,ES,"Calle de Valencia 216, 3.º",39.52371,-0.43258,by appointment,es,owner in person,
+PA-12,AC-08,Private address,private_address,Toledo,ES,"Calle de Méjico 193, 1.º A",39.89264,-4.03844,by appointment,es,owner in person,
+PA-13,AC-08,Private address,private_address,Madrid,ES,"Calle de López de Hoyos 101, 1.º A",40.4351,-3.71435,by appointment,es,owner in person,
+PA-14,AC-08,Private address,private_address,Barcelona,ES,"Carrer de Sants 4, 1.º 2.ª",41.36392,2.16523,by appointment,es,owner in person,
+PA-15,AC-11,Private address,private_address,Sabadell,ES,"Carrer de Gràcia 223, 1.º 2.ª",41.57066,2.13801,by appointment,es,owner in person,
+PA-16,AC-08,Private address,private_address,Barcelona,ES,"Passeig de Maragall 161, 1.º 2.ª",41.4156,2.19486,by appointment,es,owner in person,
+PA-17,AC-08,Private address,private_address,Fuenlabrada,ES,"Avenida de Europa 237, 3.º",40.28663,-3.82293,by appointment,es,owner in person,
+PA-18,AC-11,Private address,private_address,Valencia,ES,"Calle de Jesús 180, 2.º B",39.46613,-0.38419,by appointment,es,owner in person,
+PA-19,AC-11,Private address,private_address,Valencia,ES,"Calle de Jesús 167, 4.º C",39.44948,-0.34875,by appointment,es,owner in person,
+PA-20,AC-11,Private address,private_address,Paterna,ES,"Calle de Valencia 148, 3.º",39.49966,-0.43447,by appointment,es,owner in person,
+PA-21,AC-08,Private address,private_address,Barcelona,ES,"Carrer de Balmes 192, 2.º 3.ª",41.36115,2.19847,by appointment,es,owner in person,
+PA-22,AC-11,Private address,private_address,Barcelona,ES,"Carrer de Mallorca 100, 1.º 2.ª",41.3616,2.16634,by appointment,es,owner in person,
+PA-23,AC-11,Private address,private_address,Paterna,ES,"Calle de Valencia 86, 2.º B",39.5074,-0.45006,by appointment,es,owner in person,

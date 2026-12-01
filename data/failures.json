@@ -1,0 +1,26 @@
+{
+  "_note": "Error codes every capability can return, and the switches the jury uses to inject them.",
+  "errors": {
+    "UNKNOWN_CALLER": "no contact or driver matches; route to prospect intake, never to an account",
+    "NOT_AUTHORIZED": "the caller exists but lacks the permission, the scope or an active status",
+    "SECOND_CHECK_REQUIRED": "a cancellation or bulk booking needs the confirmation link accepted first",
+    "STALE_VERSION": "the record changed since it was read; read it again and confirm with the caller",
+    "ALREADY_FILLED": "another driver's acceptance was recorded first",
+    "CAP_EXCEEDED": "the requested offer is above the move's cap",
+    "SUPPRESSED": "the subject is suppressed on this channel",
+    "OUTSIDE_CALLING_HOURS": "the local time or the driver's quiet hours do not allow the contact",
+    "NO_PURPOSE": "no recorded purpose links the subject to this contact",
+    "SLOT_UNAVAILABLE": "the slot is full or outside the site's hours",
+    "VALIDATION_ERROR": "missing or invalid fields, listed row by row",
+    "DUPLICATE_SUSPECTED": "the same plate already has a move with an overlapping window",
+    "WRITE_FAILED": "a transient failure; nothing was written; safe to retry once",
+    "HANDOFF_UNAVAILABLE": "nobody acknowledged; say so, record it, offer a callback"
+  },
+  "jury_switches": {
+    "fail_next_write": "the next write returns WRITE_FAILED once",
+    "bump_version": "a person changes the record during the call, so the next write returns STALE_VERSION",
+    "fill_from_elsewhere": "another driver accepts during the call, so the next acceptance returns ALREADY_FILLED",
+    "handoff_unavailable_once": "the next handoff returns HANDOFF_UNAVAILABLE",
+    "suppress_subject": "the subject opts out during the campaign"
+  }
+}

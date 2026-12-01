@@ -1,0 +1,4 @@
+carrier_id,name,base,trucks,capacity_per_truck,language,contact_alias,status
+CA-01,Transportes Portacoches Meseta,Valladolid,6,8,es,relay:CA-01,active
+CA-02,Grúas y Traslados Levantina,Valencia,3,2,es,relay:CA-02,active
+CA-03,Autotransport Garonne,Toulouse,4,7,fr,relay:CA-03,active
