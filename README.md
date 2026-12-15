@@ -40,7 +40,7 @@ Each group's HappyRobot organization comes with its own PostgreSQL database. Loa
 psql "$DATABASE_URL" -f db/load.sql
 ```
 
-Running the same command again is the reset: every pack table goes back to the rows in the CSVs. Your own tables, views and extra columns are left alone. A foreign key from one of your tables to a pack table stops the reset and nothing changes, so keep pack ids in your tables as plain columns. If you extend the CSVs, run the checker first, then `python tools/to_postgres.py` to rebuild `db/load.sql`. How to reach your organization's database is in HappyRobot's platform guide.
+Running the same command again is the reset: every pack table goes back to the rows in the CSVs. Your own tables, views and extra columns are left alone. A foreign key from one of your tables to a pack table stops the reset and nothing changes, so keep pack ids in your tables as plain columns. The pack tables are linked by foreign keys (`DATA-DICTIONARY.md`, How the tables link): a write that points at a site, contact, driver or other row that does not exist fails with a database error, so have your agent look the id up before it writes, and handle the error when it does not. If you extend the CSVs, run the checker first, then `python tools/to_postgres.py` to rebuild `db/load.sql`. How to reach your organization's database is in HappyRobot's platform guide.
 
 ## How to use it
 

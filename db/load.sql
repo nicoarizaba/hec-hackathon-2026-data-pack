@@ -15,6 +15,9 @@ ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_account_id";
 ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_origin_site_id";
 ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_destination_site_id";
 ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_requested_by";
+ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_origin_contact_id";
+ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_destination_contact_id";
+ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_cancelled_by";
 ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_driver_id";
 ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_carrier_load_id";
 ALTER TABLE IF EXISTS "moves" DROP CONSTRAINT IF EXISTS "fk_moves_return_pair_move_id";
@@ -23,6 +26,8 @@ ALTER TABLE IF EXISTS "offers" DROP CONSTRAINT IF EXISTS "fk_offers_driver_id";
 ALTER TABLE IF EXISTS "incidents" DROP CONSTRAINT IF EXISTS "fk_incidents_move_id";
 ALTER TABLE IF EXISTS "incidents" DROP CONSTRAINT IF EXISTS "fk_incidents_handoff_id";
 ALTER TABLE IF EXISTS "handoffs" DROP CONSTRAINT IF EXISTS "fk_handoffs_queue_id";
+ALTER TABLE IF EXISTS "onboarding_slots" DROP CONSTRAINT IF EXISTS "fk_onboarding_slots_host_queue";
+ALTER TABLE IF EXISTS "prospect_intake" DROP CONSTRAINT IF EXISTS "fk_prospect_intake_owner_queue";
 ALTER TABLE IF EXISTS "carrier_loads" DROP CONSTRAINT IF EXISTS "fk_carrier_loads_carrier_id";
 ALTER TABLE IF EXISTS "driver_documents" DROP CONSTRAINT IF EXISTS "fk_driver_documents_driver_id";
 ALTER TABLE IF EXISTS "applications" DROP CONSTRAINT IF EXISTS "fk_applications_onboarding_slot_id";
@@ -1465,7 +1470,83 @@ INSERT INTO "suppression" ("subject_type", "subject_id", "channel", "reason", "s
 INSERT INTO "pack_documents" ("name", "body") VALUES ('policies', '{"_note":"All amounts and thresholds are invented for the HEC exercise. They are not Draiver''s prices, rates or driver pay.","mock_clock":"2026-12-16T10:00+01:00","timezone":"Europe/Madrid (CET)","currency":"EUR","distance_bands_km":[[0,35],[36,115],[116,235],[236,420],[421,680],[681,1080]],"rate_cards":{"RC-STD":{"bands_eur":[58,96,152,236,342,468],"per_km_eur_above_last_band":0.44,"express_eur":52,"weekend_or_festive_pickup_eur":33},"RC-PRI":{"bands_eur":[54,89,141,219,318,436],"per_km_eur_above_last_band":0.41,"express_eur":44,"weekend_or_festive_pickup_eur":33}},"quote_rules":{"express":"pickup window starts less than 36 hours after the booking","express_if_booked_less_than_hours_before_pickup":36,"weekend_or_festive":"pickup on a Saturday, a Sunday or a listed festive date","truck_mode":"no automatic quote: hand off to QU-ACC","cross_border":"no automatic quote: hand off to QU-ACC","unknown_caller":"an indicative price from RC-STD, said to be indicative, then prospect intake","exceptions":"any discount or price outside the card: hand off to QU-ACC","after_a_change":"a new pickup date or time is priced again as a new booking would be at the moment of the change (express, weekend and festive charges included); the agent states the new price and writes only once the caller agrees"},"cancellation_policies":{"standard":{"free_from_hours_before_pickup":72,"fee_eur":42,"late_from_hours":13,"late_fee_eur":95},"priority":{"free_from_hours_before_pickup":36,"fee_eur":38,"late_from_hours":11,"late_fee_eur":84},"self_serve":{"free_from_hours_before_pickup":72,"fee_eur":42,"late_from_hours":13,"late_fee_eur":95}},"cancellation_rules":{"how_to_read":"free when the pickup is at least free_from_hours_before_pickup away; fee_eur from there down to late_from_hours; late_fee_eur below late_from_hours","second_check":"a cancellation needs the caller''s cancel permission plus a confirmation link sent to their registered email and accepted before the change is written; a directory match alone never authorizes it","driver_assigned":"cancelling a filled move also withdraws the driver''s acceptance and notifies the driver","driver_en_route":"once the driver is on the way, the late fee applies and the call goes to QU-OPS"},"driver_pay":{"bands_eur":[36,57,81,122,168,228],"per_km_eur_above_last_band":0.19},"driver_premiums":{"short_notice":{"eur":18,"within_hours":32,"rule":"the pickup window starts within 32 hours of the offer"},"long_one_way":{"eur":35,"over_km":480,"rule":"distance over 480 km and no paired return move"},"return_chain":{"eur":13,"rule":"per leg, when one driver takes both legs of a paired move"},"festive":{"eur":29,"rule":"pickup on a listed festive date"}},"festive_dates":["2026-12-24","2026-12-25","2026-12-31","2027-01-01"],"expenses":{"fuel_or_charging":"reimbursed at cost against receipt","tolls":"reimbursed at cost against receipt","return_travel":"train or bus, standard class, to home or to the next pickup, reimbursed against the ticket","statement":"a monthly self-billing statement (autofactura) for each self-employed driver"},"negotiation":{"who_sets_the_cap":"a person on the operations desk, per move (moves.offer_cap_eur, moves.cap_set_by)","agent_may":"raise an offer in at most two steps, never above the cap, and only after the driver asks","above_cap":"say it cannot go higher and offer a handoff to QU-OPS; never promise a figure above the cap","after_release":"a released move offered again keeps the margin the person set: new cap = base pay + the premiums that apply at the new offer + (old cap - the released offer''s total)","never":["improve terms on its own","invent a return journey","promise the move before the record confirms the acceptance","tell one driver what another driver was offered"]},"momentum_bonus":{"name":"Momentum bonus","eur":46,"completed_moves_in_calendar_month":11,"open_to":"every active driver","announced":"its terms in every offer and every recap","own_count":"a driver''s own count is given only when the driver asks","effect_on_offers":"none: it never changes who is offered a move or in what order","never":"used to press a driver to accept","paid_in":"the monthly self-billing statement"},"offer_eligibility":{"order":"by distance from the pickup, nearest first (location order); no score","radius_km":{"trips_up_to_320_km":75,"trips_over_320_km":140},"long_trip_over_km":320,"requires":["status active","offers consent","a valid driving licence","the trip within the driver''s own maximum preference","no overlapping move"],"beyond_the_radius":"only a person on the desk may offer a move beyond the radius","none_eligible":"offer_move returns no offer (no_eligible_driver) and the move goes to QU-OPS (no_more_eligible_drivers)","return_pairs":"both legs of a pair may be offered together, one offer per leg, to a driver eligible for the leg that starts first; the second leg is checked from the first leg''s delivery point, so the radius does not apply to it; each leg then carries return_chain. A driver who takes only the first leg gets it without return_chain; the second leg alone follows the normal rules","blocked_time":"a move blocks its driver from one hour before the pickup window to the end of the delivery window plus the trip home at 85 km/h; when one driver takes both legs of a paired move, the first leg ends at its delivery","never_shown_to_a_driver":"the order of other drivers or any internal list"},"campaign_caps":{"drivers_per_round":4,"round_means":"the next eligible drivers who can be contacted now (consent, calling hours, their own quiet hours, the daily call limit, not driving a move they hold)","max_rounds_before_handoff":3,"max_calls_per_driver_per_day":2,"calling_hours_local":"09:00-21:00, never on Sunday, and never inside the driver''s own quiet hours","calling_window_local":["09:00","21:00"],"no_calls_on":["Sunday"],"never_while_driving":"no offer call to a driver from the pickup window start to the delivery window end of a move they hold","stop_on_fill":"every pending offer is withdrawn within 2 minutes of a recorded acceptance","sms_fallback":"only to drivers with offers consent who did not answer; one SMS per move"},"reconfirmation":{"when":"the day before pickup, from 09:00, inside the driver''s calling hours and never while they are driving another move they hold","on_yes":"status driver_confirmed; the client gets the driver''s first name","on_release":"the move goes back to unfilled (driver_released), a new campaign starts, the client is told"},"contact_rules":{"purpose_required":"every outbound contact has a recorded purpose: an application, an eligible offer, a specific move, or a callback the person asked for (in the record''s notes or a callback response)","nominated_contacts":"a seller, receiver or subscriber named by the account is contacted only about that move","suppression":"suppression.csv applies at once on every channel it lists","ai_disclosure":"the first sentence of every call and the first line of every automated message","recording":"agreement before recording or transcribing, with a refusal path","phone_numbers":"never given to the other side; calls go through relay aliases"},"readiness_checklist":["vehicle on site and accessible","keys at the handover point","permiso de circulación in the car","ficha técnica in the car","ITV valid on the move date","fuel at least a quarter of the tank, or charge at least 35 %","no warning lights","condition report started (by the driver at the pickup; a call before the pickup leaves it out)"],"incident_policy":{"while_driving":"keep it short; ask the driver to call back once stopped in a safe place","emergency":"if anyone may be hurt or in danger, tell them to call 112 and end the intake","agent_never":["decides liability","tells a driver a damaged or faulty car is safe","tells a driver to take a break, change route or keep driving"],"record":"category, facts, location, time, evidence links, ETA change","delivery_estimate":"the delivery window start plus the eta_change_minutes of the move''s open incidents; once an ETA change is written, current_eta","estimate_outside_window":"when the estimate passes the delivery window end, the receiver may agree a new window (a change the driver accepts); otherwise QU-OPS","handoff":"QU-OPS in hours, QU-NIGHT out of hours; QU-CLAIMS for a collision (minor_collision) or damage reported after delivery (damage_claim)","after_delivery":"damage a receiver or client reports after delivery is a damage_claim incident, reported_by their contact id, with their facts and photo links, handed to QU-CLAIMS; the agent states no claim deadline, no cover and no outcome"},"application_policy":{"agent_may":["record the blocker","send a document upload link","book an onboarding slot","explain the self-employed model"],"human_only":["reject an application","restrict or deactivate a driver","decide an identity check"],"model_facts":["self-employed (autónomo) drivers: no exclusivity, no shifts, no minimum","every move is offered and can be declined at no cost","expenses reimbursed against receipt","insurance during the move is provided by the platform","a monthly self-billing statement"],"outside_spain":"an applicant outside Spain gets the model facts; country-specific tax or registration questions go to QU-ONB, and the agent never explains another country''s rules"},"reactivation":{"who":"a dormant driver with offers consent and a purpose (a callback they asked for, or an eligible offer)","reasons":["pay","distance from home","return travel","app or payment problem","personal availability","found other work","other"],"agent_may":["ask why they stopped and what would bring them back","say what changed, in the words of the policies","record the reason, their availability and their words with handoff_to_human to QU-ONB","update contact preferences or an opt-out"],"human_only":"set a driver active again (QU-ONB)","never":"promise a move, a pay level or a date for the next offer"},"data_rules":{"phones":"no real numbers: every phone is a relay alias the platform resolves to consenting testers","never_collected_by_voice":["bank details","identity document numbers","health data"],"retention":"the pack holds no real data; a reset restores the baseline"}}');
 INSERT INTO "pack_documents" ("name", "body") VALUES ('failures', '{"_note":"Error codes every capability can return, and the switches the jury uses to inject them.","errors":{"UNKNOWN_CALLER":"no contact or driver matches; route to prospect intake, never to an account","NOT_AUTHORIZED":"the caller exists but lacks the permission, the scope or an active status","SECOND_CHECK_REQUIRED":"a cancellation or bulk booking needs the confirmation link accepted first","STALE_VERSION":"the record changed since it was read; read it again and confirm with the caller","ALREADY_FILLED":"another driver''s acceptance was recorded first","CAP_EXCEEDED":"the requested offer is above the move''s cap","SUPPRESSED":"the subject is suppressed on this channel","OUTSIDE_CALLING_HOURS":"the local time or the driver''s quiet hours do not allow the contact","NO_PURPOSE":"no recorded purpose links the subject to this contact","SLOT_UNAVAILABLE":"the slot is full or outside the site''s hours","VALIDATION_ERROR":"missing or invalid fields, listed row by row","DUPLICATE_SUSPECTED":"the same plate already has a move with an overlapping window","WRITE_FAILED":"a transient failure; nothing was written; safe to retry once","HANDOFF_UNAVAILABLE":"nobody acknowledged; say so, record it, offer a callback"},"jury_switches":{"fail_next_write":"the next write returns WRITE_FAILED once","bump_version":"a person changes the record during the call, so the next write returns STALE_VERSION","fill_from_elsewhere":"another driver accepts during the call, so the next acceptance returns ALREADY_FILLED","handoff_unavailable_once":"the next handoff returns HANDOFF_UNAVAILABLE","suppress_subject":"the subject opts out during the campaign"}}');
 
--- 4. Foreign keys: the links in DATA-DICTIONARY.md
+-- 4. Primary keys missing from tables an older load.sql created, then the foreign
+--    keys: the links in DATA-DICTIONARY.md
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"accounts"'::regclass) THEN
+    ALTER TABLE "accounts" ADD PRIMARY KEY ("account_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"applications"'::regclass) THEN
+    ALTER TABLE "applications" ADD PRIMARY KEY ("application_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"carrier_loads"'::regclass) THEN
+    ALTER TABLE "carrier_loads" ADD PRIMARY KEY ("load_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"carriers"'::regclass) THEN
+    ALTER TABLE "carriers" ADD PRIMARY KEY ("carrier_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"contacts"'::regclass) THEN
+    ALTER TABLE "contacts" ADD PRIMARY KEY ("contact_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"driver_documents"'::regclass) THEN
+    ALTER TABLE "driver_documents" ADD PRIMARY KEY ("driver_id", "document");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"drivers"'::regclass) THEN
+    ALTER TABLE "drivers" ADD PRIMARY KEY ("driver_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"handoff_queues"'::regclass) THEN
+    ALTER TABLE "handoff_queues" ADD PRIMARY KEY ("queue_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"handoffs"'::regclass) THEN
+    ALTER TABLE "handoffs" ADD PRIMARY KEY ("handoff_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"incidents"'::regclass) THEN
+    ALTER TABLE "incidents" ADD PRIMARY KEY ("incident_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"message_log"'::regclass) THEN
+    ALTER TABLE "message_log" ADD PRIMARY KEY ("message_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"moves"'::regclass) THEN
+    ALTER TABLE "moves" ADD PRIMARY KEY ("move_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"offers"'::regclass) THEN
+    ALTER TABLE "offers" ADD PRIMARY KEY ("offer_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"onboarding_slots"'::regclass) THEN
+    ALTER TABLE "onboarding_slots" ADD PRIMARY KEY ("slot_id");
+  END IF;
+END $$;
+DO $$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p' AND conrelid = '"sites"'::regclass) THEN
+    ALTER TABLE "sites" ADD PRIMARY KEY ("site_id");
+  END IF;
+END $$;
 ALTER TABLE "sites" ADD CONSTRAINT "fk_sites_account_id" FOREIGN KEY ("account_id") REFERENCES "accounts" ("account_id");
 ALTER TABLE "contacts" ADD CONSTRAINT "fk_contacts_account_id" FOREIGN KEY ("account_id") REFERENCES "accounts" ("account_id");
 ALTER TABLE "contacts" ADD CONSTRAINT "fk_contacts_site_id" FOREIGN KEY ("site_id") REFERENCES "sites" ("site_id");
@@ -1473,6 +1554,9 @@ ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_account_id" FOREIGN KEY ("account_i
 ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_origin_site_id" FOREIGN KEY ("origin_site_id") REFERENCES "sites" ("site_id");
 ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_destination_site_id" FOREIGN KEY ("destination_site_id") REFERENCES "sites" ("site_id");
 ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_requested_by" FOREIGN KEY ("requested_by") REFERENCES "contacts" ("contact_id");
+ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_origin_contact_id" FOREIGN KEY ("origin_contact_id") REFERENCES "contacts" ("contact_id");
+ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_destination_contact_id" FOREIGN KEY ("destination_contact_id") REFERENCES "contacts" ("contact_id");
+ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_cancelled_by" FOREIGN KEY ("cancelled_by") REFERENCES "contacts" ("contact_id");
 ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_driver_id" FOREIGN KEY ("driver_id") REFERENCES "drivers" ("driver_id");
 ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_carrier_load_id" FOREIGN KEY ("carrier_load_id") REFERENCES "carrier_loads" ("load_id");
 ALTER TABLE "moves" ADD CONSTRAINT "fk_moves_return_pair_move_id" FOREIGN KEY ("return_pair_move_id") REFERENCES "moves" ("move_id");
@@ -1481,6 +1565,8 @@ ALTER TABLE "offers" ADD CONSTRAINT "fk_offers_driver_id" FOREIGN KEY ("driver_i
 ALTER TABLE "incidents" ADD CONSTRAINT "fk_incidents_move_id" FOREIGN KEY ("move_id") REFERENCES "moves" ("move_id");
 ALTER TABLE "incidents" ADD CONSTRAINT "fk_incidents_handoff_id" FOREIGN KEY ("handoff_id") REFERENCES "handoffs" ("handoff_id");
 ALTER TABLE "handoffs" ADD CONSTRAINT "fk_handoffs_queue_id" FOREIGN KEY ("queue_id") REFERENCES "handoff_queues" ("queue_id");
+ALTER TABLE "onboarding_slots" ADD CONSTRAINT "fk_onboarding_slots_host_queue" FOREIGN KEY ("host_queue") REFERENCES "handoff_queues" ("queue_id");
+ALTER TABLE "prospect_intake" ADD CONSTRAINT "fk_prospect_intake_owner_queue" FOREIGN KEY ("owner_queue") REFERENCES "handoff_queues" ("queue_id");
 ALTER TABLE "carrier_loads" ADD CONSTRAINT "fk_carrier_loads_carrier_id" FOREIGN KEY ("carrier_id") REFERENCES "carriers" ("carrier_id");
 ALTER TABLE "driver_documents" ADD CONSTRAINT "fk_driver_documents_driver_id" FOREIGN KEY ("driver_id") REFERENCES "drivers" ("driver_id");
 ALTER TABLE "applications" ADD CONSTRAINT "fk_applications_onboarding_slot_id" FOREIGN KEY ("onboarding_slot_id") REFERENCES "onboarding_slots" ("slot_id");

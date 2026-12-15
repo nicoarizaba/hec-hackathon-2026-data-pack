@@ -13,12 +13,13 @@ accounts --< sites --< contacts
           |  \-- return_pair_move_id --> moves (the other leg)
           +--< offers >-- drivers
           +--< incidents --> handoffs --> handoff_queues
-applications --> onboarding_slots
+moves.cancelled_by --> contacts
+applications --> onboarding_slots --> handoff_queues (host_queue)
+prospect_intake --> handoff_queues (owner_queue): unknown callers who want to become clients
 suppression, message_log: point at any subject by id (CT-, DR-, AP-, MV-)
-prospect_intake: unknown callers who want to become clients
 ```
 
-`db/load.sql` creates these links as foreign keys (except suppression and message_log, which can point at any table).
+`db/load.sql` creates these links as foreign keys (except suppression and message_log, which can point at any table). Writing a row that points at an id that does not exist (a move with an unknown site, contact or driver) fails with a foreign key error.
 
 Id prefixes: `AC-` account, `RX-` external receiver account, `ST-` site, `PA-` private address, `CT-` contact, `DR-` driver, `AP-` application, `MV-` move, `OF-` offer, `IN-` incident, `HO-` handoff, `QU-` queue, `CA-` carrier, `LD-` carrier load, `MS-` message, `SL-OB-` onboarding slot, `OPS-ALIAS-` and similar: staff on a queue.
 

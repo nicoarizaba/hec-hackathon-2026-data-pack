@@ -19,7 +19,9 @@ otherwise TEXT. Lists inside a cell (values separated by ";") stay TEXT. An empt
 NULL. The first column is the primary key when its name ends in "_id" and every value is
 present and unique; COMPOSITE_KEYS covers tables keyed by two columns. FOREIGN_KEYS are the
 links in DATA-DICTIONARY.md: load.sql drops them before the reset and adds them back at the
-end, and this script stops if a value points at a row that does not exist. policies.json and
+end, and this script stops if a value points at a row that does not exist. At the end, load.sql
+also adds any primary key missing from a table an older load.sql created, so a re-run on an
+existing database ends with the same keys as a fresh load. policies.json and
 failures.json go into the table pack_documents as JSONB.
 
 After you extend the CSVs, run tools/verify_pack.py first, then this script again.
@@ -51,6 +53,9 @@ FOREIGN_KEYS = [
     ("moves", "origin_site_id", "sites", "site_id"),
     ("moves", "destination_site_id", "sites", "site_id"),
     ("moves", "requested_by", "contacts", "contact_id"),
+    ("moves", "origin_contact_id", "contacts", "contact_id"),
+    ("moves", "destination_contact_id", "contacts", "contact_id"),
+    ("moves", "cancelled_by", "contacts", "contact_id"),
     ("moves", "driver_id", "drivers", "driver_id"),
     ("moves", "carrier_load_id", "carrier_loads", "load_id"),
     ("moves", "return_pair_move_id", "moves", "move_id"),
@@ -59,6 +64,8 @@ FOREIGN_KEYS = [
     ("incidents", "move_id", "moves", "move_id"),
     ("incidents", "handoff_id", "handoffs", "handoff_id"),
     ("handoffs", "queue_id", "handoff_queues", "queue_id"),
+    ("onboarding_slots", "host_queue", "handoff_queues", "queue_id"),
+    ("prospect_intake", "owner_queue", "handoff_queues", "queue_id"),
     ("carrier_loads", "carrier_id", "carriers", "carrier_id"),
     ("driver_documents", "driver_id", "drivers", "driver_id"),
     ("applications", "onboarding_slot_id", "onboarding_slots", "slot_id"),
@@ -123,7 +130,8 @@ def table_sql(name, header, rows):
     for row in rows:
         vals = ", ".join(literal(v, k) for v, k in zip(row, kinds))
         inserts.append(f"INSERT INTO {quote_ident(name)} ({cols}) VALUES ({vals});")
-    return "\n".join(create), "\n".join(inserts), kinds
+    key = composite or ((header[0],) if pk else ())
+    return "\n".join(create), "\n".join(inserts), key
 
 
 def main():
@@ -143,7 +151,7 @@ def main():
              "-- CSVs; your own tables, views and extra columns are left alone.",
              "BEGIN;"]
     summary = []
-    creates, fills, names, data = [], [], [], {}
+    creates, fills, names, data, keys = [], [], [], {}, []
     for f in csvs:
         name = f[:-4]
         with open(os.path.join(args.data, f), encoding="utf-8", newline="") as fh:
@@ -153,11 +161,13 @@ def main():
         bad = [i for i, r in enumerate(rows, 2) if len(r) != len(header)]
         if bad:
             sys.exit(f"{f}: rows {bad[:5]} have more cells than the header")
-        create, inserts, kinds = table_sql(name, header, rows)
+        create, inserts, key = table_sql(name, header, rows)
         creates.append(f"\n-- {name}\n{create}")
         fills.append(f"\n-- {name}: {len(rows)} rows\n{inserts}")
         names.append(name)
         data[name] = (header, rows)
+        if key:
+            keys.append((name, key))
         summary.append((name, len(rows)))
 
     fks = []
@@ -195,7 +205,15 @@ def main():
     for name, body in docs:
         parts.append("INSERT INTO \"pack_documents\" (\"name\", \"body\") VALUES ('"
                      + name + "', '" + body.replace("'", "''") + "');")
-    parts.append("\n-- 4. Foreign keys: the links in DATA-DICTIONARY.md")
+    parts.append("\n-- 4. Primary keys missing from tables an older load.sql created, then the foreign")
+    parts.append("--    keys: the links in DATA-DICTIONARY.md")
+    for name, key in keys:
+        cols = ", ".join(quote_ident(c) for c in key)
+        parts.append("DO $$ BEGIN\n"
+                     "  IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE contype = 'p'"
+                     f" AND conrelid = '{quote_ident(name)}'::regclass) THEN\n"
+                     f"    ALTER TABLE {quote_ident(name)} ADD PRIMARY KEY ({cols});\n"
+                     "  END IF;\nEND $$;")
     parts.extend(f"ALTER TABLE {quote_ident(t)} ADD CONSTRAINT {n} FOREIGN KEY ({quote_ident(c)})"
                  f" REFERENCES {quote_ident(r)} ({quote_ident(rc)});" for t, c, r, rc, n in fks)
     parts.append("\nCOMMIT;\n")
